@@ -27,7 +27,9 @@ def classify(title, ptype, season0, brand):
     cat = next((c for c, rx in CAT if re.search(rx, title, re.I)), None) or next((c for c, rx in PT if re.search(rx, ptype)), None)
     if not cat: return None
     s = {'Ανοιξη-Καλοκαίρι': 'Καλοκαιρινά', 'Φθινόπωρο-Χειμώνας': 'Χειμερινά', 'Όλο το χρόνο': 'Όλο το χρόνο'}.get(season0.strip())
-    if cat in SUMMER_CATS or 'Καλοκαιρινές' in ptype: s = 'Καλοκαιρινά'  # open shoes never count as in-season in winter, whatever the label says
+    if cat == 'Σαμπό':  # work clogs are worn all year; only τσόκαρα (open slides) are summer. Visual check 30.11.2026: client tag marked 38 work clogs summer
+        s = 'Καλοκαιρινά' if re.search(r'τσ[οό]καρ', title, re.I) or 'Τσόκαρα' in ptype else 'Όλο το χρόνο'
+    elif cat in SUMMER_CATS or 'Καλοκαιρινές' in ptype: s = 'Καλοκαιρινά'  # open shoes never count as in-season in winter, whatever the label says
     elif 'Χειμερινές' in ptype or (not s and cat == 'Μπότες - Μποτάκια'): s = 'Χειμερινά'
     s = s or 'Όλο το χρόνο'
     gender = 'Παιδικά' if re.search(r'ΠΑΙΔΙΚΑ', ptype) or re.search(r'walk it', title, re.I) else \

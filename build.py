@@ -15,9 +15,11 @@ ua = lambda u: urllib.request.Request(urllib.parse.quote(u, safe=':/%?=&'), head
 raw = open(args.feed, 'rb').read() if args.feed else urllib.request.urlopen(ua(FEED), timeout=180).read()
 g = lambda it, k: (it.findtext('g:' + k, namespaces=NS) or '').strip()
 items = []
+SEASON_FIX = {r['group_id']: r['season'] for r in csv.DictReader(open('season_overrides.csv'))} if os.path.exists('season_overrides.csv') else {}
 for it in ET.fromstring(raw).findall('.//item'):
     c = classify(g(it, 'title'), g(it, 'product_type'), g(it, 'custom_label_0'), g(it, 'brand'))
     if not c: continue
+    c['season'] = SEASON_FIX.get(g(it, 'id').split('-')[0], c['season'])  # visual-check overrides by product group
     price = float((g(it, 'sale_price') or g(it, 'price') or '0').split()[0])
     p = dict(id=g(it, 'id'), image=g(it, 'image_link'), name=cards.clean_name(g(it, 'title')), brand=g(it, 'brand'), title=g(it, 'title'),
              ship=price > cards.FREE_SHIP_OVER, usps=[u for u, _ in cards.usps(g(it, 'description'))], link=g(it, 'link'), stock=g(it, 'availability'), **c)
