@@ -7472,6 +7472,24 @@
 "Αντιολισθητική σόλα"
 ]
 },
+"1582-19673": {
+"hash": "17432f4caa84",
+"image": "https://www.somaigia-shoes.gr/7230-large_default_2x/sabo-400.jpg",
+"title": "Σαμπό 400 ΧΡΩΜΑ Εμπριμέ Νούμερο 40",
+"season": "Όλο το χρόνο",
+"category": "Σαμπό",
+"gender": "Unisex",
+"segment": "Σαμπό",
+"ship": false,
+"stock": "in stock",
+"link": "https://www.somaigia-shoes.gr/anatomika/1582-19673-sabo-400.html#/27-size-40/112-χρωμα-εμπριμέ",
+"name": "Σαμπό 400",
+"usps": [
+"Ανατομικός πάτος",
+"Αντικραδασμική σόλα",
+"Αντιολισθητική σόλα"
+]
+},
 "1582-19675": {
 "hash": "17432f4caa84",
 "image": "https://www.somaigia-shoes.gr/7230-large_default_2x/sabo-400.jpg",
@@ -19625,24 +19643,6 @@
 "ship": false,
 "stock": "in stock",
 "link": "https://www.somaigia-shoes.gr/casual/2118-15570-casual-9204.html#/17-χρωμα-καφέ/28-size-41",
-"name": "Casual 9204",
-"usps": [
-"Αποσπώμενος πάτος",
-"Αντικραδασμική σόλα",
-"Πλενόμενος πάτος"
-]
-},
-"2118-15580": {
-"hash": "88210da3bcc0",
-"image": "https://www.somaigia-shoes.gr/6607-large_default_2x/casual-9204.jpg",
-"title": "Casual 9204 ΧΡΩΜΑ Καφέ Νούμερο 35",
-"season": "Χειμερινά",
-"category": "Casual",
-"gender": "Γυναικεία",
-"segment": "Ανατομικά",
-"ship": false,
-"stock": "in stock",
-"link": "https://www.somaigia-shoes.gr/casual/2118-15580-casual-9204.html#/17-χρωμα-καφέ/22-size-35",
 "name": "Casual 9204",
 "usps": [
 "Αποσπώμενος πάτος",
@@ -48099,24 +48099,6 @@
 "ship": true,
 "stock": "in stock",
 "link": "https://www.somaigia-shoes.gr/botes-botakia/2865-22975-botaki-21001.html#/17-χρωμα-καφέ/28-size-41",
-"name": "Μποτάκι 21001",
-"usps": [
-"Αποσπώμενος ανατομικός πάτος",
-"Γνήσιο δέρμα",
-"Αντιολισθητική σόλα"
-]
-},
-"2865-22976": {
-"hash": "44cb090d4e57",
-"image": "https://www.somaigia-shoes.gr/8492-large_default_2x/botaki-21001.jpg",
-"title": "Μποτάκι 21001 ΧΡΩΜΑ Καφέ Νούμερο 42",
-"season": "Χειμερινά",
-"category": "Μπότες - Μποτάκια",
-"gender": "Γυναικεία",
-"segment": "Ανατομικά",
-"ship": true,
-"stock": "in stock",
-"link": "https://www.somaigia-shoes.gr/botes-botakia/2865-22976-botaki-21001.html#/17-χρωμα-καφέ/29-size-42",
 "name": "Μποτάκι 21001",
 "usps": [
 "Αποσπώμενος ανατομικός πάτος",
