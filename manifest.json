@@ -6861,23 +6861,6 @@
 "Αντιολισθητική σόλα"
 ]
 },
-"1549-9805": {
-"hash": "a41b15cecfc6",
-"image": "https://www.somaigia-shoes.gr/9781-large_default_2x/bota-5100.jpg",
-"title": "Μπότα 5100 ΧΡΩΜΑ Μαύρο Νούμερο 37",
-"season": "Χειμερινά",
-"category": "Μπότες - Μποτάκια",
-"gender": "Γυναικεία",
-"segment": "Ανατομικά",
-"ship": false,
-"stock": "in stock",
-"link": "https://www.somaigia-shoes.gr/botes-botakia/1549-9805-bota-5100.html#/11-χρωμα-μαύρο/24-size-37",
-"name": "Μπότα 5100",
-"usps": [
-"Αποσπώμενος ανατομικός πάτος",
-"Αντιολισθητική σόλα"
-]
-},
 "1549-9807": {
 "hash": "a41b15cecfc6",
 "image": "https://www.somaigia-shoes.gr/9781-large_default_2x/bota-5100.jpg",
@@ -20651,22 +20634,6 @@
 "ship": false,
 "stock": "in stock",
 "link": "https://www.somaigia-shoes.gr/pantofles/2153-15924-pantofla-5034.html#/17-χρωμα-καφέ/24-size-37",
-"name": "Παντόφλα 5034",
-"usps": [
-"Αντικραδασμική σόλα"
-]
-},
-"2153-15927": {
-"hash": "7c18e27b983c",
-"image": "https://www.somaigia-shoes.gr/7557-large_default_2x/pantofla-5034.jpg",
-"title": "Παντόφλα 5034 ΧΡΩΜΑ Καφέ Νούμερο 40",
-"season": "Χειμερινά",
-"category": "Παντόφλες",
-"gender": "Γυναικεία",
-"segment": "Ανατομικά",
-"ship": false,
-"stock": "in stock",
-"link": "https://www.somaigia-shoes.gr/pantofles/2153-15927-pantofla-5034.html#/17-χρωμα-καφέ/27-size-40",
 "name": "Παντόφλα 5034",
 "usps": [
 "Αντικραδασμική σόλα"
@@ -62042,6 +62009,182 @@
 "usps": [
 "Ανατομικός πάτος",
 "Αντιολισθητική σόλα"
+]
+},
+"3506-25149": {
+"hash": "645de66f8b9d",
+"image": "https://www.somaigia-shoes.gr/10324-large_default_2x/pantofla-gr888d.jpg",
+"title": "Παντόφλα GR888D ΧΡΩΜΑ Λαδί Νούμερο 36",
+"season": "Χειμερινά",
+"category": "Παντόφλες",
+"gender": "Unisex",
+"segment": "Ανατομικά",
+"ship": false,
+"stock": "in stock",
+"link": "https://www.somaigia-shoes.gr/anatomika/3506-25149-pantofla-gr888d.html#/23-size-36/58-χρωμα-λαδί",
+"name": "Παντόφλα GR888D",
+"usps": [
+"Αντικραδασμική σόλα"
+]
+},
+"3506-25150": {
+"hash": "645de66f8b9d",
+"image": "https://www.somaigia-shoes.gr/10324-large_default_2x/pantofla-gr888d.jpg",
+"title": "Παντόφλα GR888D ΧΡΩΜΑ Λαδί Νούμερο 37",
+"season": "Χειμερινά",
+"category": "Παντόφλες",
+"gender": "Unisex",
+"segment": "Ανατομικά",
+"ship": false,
+"stock": "in stock",
+"link": "https://www.somaigia-shoes.gr/anatomika/3506-25150-pantofla-gr888d.html#/24-size-37/58-χρωμα-λαδί",
+"name": "Παντόφλα GR888D",
+"usps": [
+"Αντικραδασμική σόλα"
+]
+},
+"3506-25151": {
+"hash": "645de66f8b9d",
+"image": "https://www.somaigia-shoes.gr/10324-large_default_2x/pantofla-gr888d.jpg",
+"title": "Παντόφλα GR888D ΧΡΩΜΑ Λαδί Νούμερο 38",
+"season": "Χειμερινά",
+"category": "Παντόφλες",
+"gender": "Unisex",
+"segment": "Ανατομικά",
+"ship": false,
+"stock": "in stock",
+"link": "https://www.somaigia-shoes.gr/anatomika/3506-25151-pantofla-gr888d.html#/25-size-38/58-χρωμα-λαδί",
+"name": "Παντόφλα GR888D",
+"usps": [
+"Αντικραδασμική σόλα"
+]
+},
+"3506-25152": {
+"hash": "645de66f8b9d",
+"image": "https://www.somaigia-shoes.gr/10324-large_default_2x/pantofla-gr888d.jpg",
+"title": "Παντόφλα GR888D ΧΡΩΜΑ Λαδί Νούμερο 39",
+"season": "Χειμερινά",
+"category": "Παντόφλες",
+"gender": "Unisex",
+"segment": "Ανατομικά",
+"ship": false,
+"stock": "in stock",
+"link": "https://www.somaigia-shoes.gr/anatomika/3506-25152-pantofla-gr888d.html#/26-size-39/58-χρωμα-λαδί",
+"name": "Παντόφλα GR888D",
+"usps": [
+"Αντικραδασμική σόλα"
+]
+},
+"3506-25153": {
+"hash": "645de66f8b9d",
+"image": "https://www.somaigia-shoes.gr/10324-large_default_2x/pantofla-gr888d.jpg",
+"title": "Παντόφλα GR888D ΧΡΩΜΑ Λαδί Νούμερο 40",
+"season": "Χειμερινά",
+"category": "Παντόφλες",
+"gender": "Unisex",
+"segment": "Ανατομικά",
+"ship": false,
+"stock": "in stock",
+"link": "https://www.somaigia-shoes.gr/anatomika/3506-25153-pantofla-gr888d.html#/27-size-40/58-χρωμα-λαδί",
+"name": "Παντόφλα GR888D",
+"usps": [
+"Αντικραδασμική σόλα"
+]
+},
+"3506-25154": {
+"hash": "645de66f8b9d",
+"image": "https://www.somaigia-shoes.gr/10324-large_default_2x/pantofla-gr888d.jpg",
+"title": "Παντόφλα GR888D ΧΡΩΜΑ Λαδί Νούμερο 41",
+"season": "Χειμερινά",
+"category": "Παντόφλες",
+"gender": "Unisex",
+"segment": "Ανατομικά",
+"ship": false,
+"stock": "in stock",
+"link": "https://www.somaigia-shoes.gr/anatomika/3506-25154-pantofla-gr888d.html#/28-size-41/58-χρωμα-λαδί",
+"name": "Παντόφλα GR888D",
+"usps": [
+"Αντικραδασμική σόλα"
+]
+},
+"3507-25161": {
+"hash": "0de8b471db0d",
+"image": "https://www.somaigia-shoes.gr/10330-large_default_2x/pantofla-gr888d.jpg",
+"title": "Παντόφλα GR888D ΧΡΩΜΑ Floral Νούμερο 36",
+"season": "Χειμερινά",
+"category": "Παντόφλες",
+"gender": "Unisex",
+"segment": "Ανατομικά",
+"ship": false,
+"stock": "in stock",
+"link": "https://www.somaigia-shoes.gr/anatomika/3507-25161-pantofla-gr888d.html#/23-size-36/140-χρωμα-floral",
+"name": "Παντόφλα GR888D",
+"usps": [
+"Αντικραδασμική σόλα"
+]
+},
+"3507-25162": {
+"hash": "0de8b471db0d",
+"image": "https://www.somaigia-shoes.gr/10330-large_default_2x/pantofla-gr888d.jpg",
+"title": "Παντόφλα GR888D ΧΡΩΜΑ Floral Νούμερο 37",
+"season": "Χειμερινά",
+"category": "Παντόφλες",
+"gender": "Unisex",
+"segment": "Ανατομικά",
+"ship": false,
+"stock": "in stock",
+"link": "https://www.somaigia-shoes.gr/anatomika/3507-25162-pantofla-gr888d.html#/24-size-37/140-χρωμα-floral",
+"name": "Παντόφλα GR888D",
+"usps": [
+"Αντικραδασμική σόλα"
+]
+},
+"3507-25163": {
+"hash": "0de8b471db0d",
+"image": "https://www.somaigia-shoes.gr/10330-large_default_2x/pantofla-gr888d.jpg",
+"title": "Παντόφλα GR888D ΧΡΩΜΑ Floral Νούμερο 38",
+"season": "Χειμερινά",
+"category": "Παντόφλες",
+"gender": "Unisex",
+"segment": "Ανατομικά",
+"ship": false,
+"stock": "in stock",
+"link": "https://www.somaigia-shoes.gr/anatomika/3507-25163-pantofla-gr888d.html#/25-size-38/140-χρωμα-floral",
+"name": "Παντόφλα GR888D",
+"usps": [
+"Αντικραδασμική σόλα"
+]
+},
+"3507-25164": {
+"hash": "0de8b471db0d",
+"image": "https://www.somaigia-shoes.gr/10330-large_default_2x/pantofla-gr888d.jpg",
+"title": "Παντόφλα GR888D ΧΡΩΜΑ Floral Νούμερο 39",
+"season": "Χειμερινά",
+"category": "Παντόφλες",
+"gender": "Unisex",
+"segment": "Ανατομικά",
+"ship": false,
+"stock": "in stock",
+"link": "https://www.somaigia-shoes.gr/anatomika/3507-25164-pantofla-gr888d.html#/26-size-39/140-χρωμα-floral",
+"name": "Παντόφλα GR888D",
+"usps": [
+"Αντικραδασμική σόλα"
+]
+},
+"3507-25165": {
+"hash": "0de8b471db0d",
+"image": "https://www.somaigia-shoes.gr/10330-large_default_2x/pantofla-gr888d.jpg",
+"title": "Παντόφλα GR888D ΧΡΩΜΑ Floral Νούμερο 40",
+"season": "Χειμερινά",
+"category": "Παντόφλες",
+"gender": "Unisex",
+"segment": "Ανατομικά",
+"ship": false,
+"stock": "in stock",
+"link": "https://www.somaigia-shoes.gr/anatomika/3507-25165-pantofla-gr888d.html#/27-size-40/140-χρωμα-floral",
+"name": "Παντόφλα GR888D",
+"usps": [
+"Αντικραδασμική σόλα"
 ]
 }
 }
