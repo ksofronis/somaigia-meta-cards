@@ -34622,24 +34622,6 @@
 "Αντικραδασμική σόλα"
 ]
 },
-"2506-20310": {
-"hash": "4083fe2826eb",
-"image": "https://www.somaigia-shoes.gr/6640-large_default_2x/pantofla-1166356.jpg",
-"title": "Παντόφλα 1166356 ΧΡΩΜΑ Γκρι Νούμερο 36",
-"season": "Χειμερινά",
-"category": "Παντόφλες",
-"gender": "Γυναικεία",
-"segment": "Ανατομικά",
-"ship": false,
-"stock": "in stock",
-"link": "https://www.somaigia-shoes.gr/pantofles/2506-20310-pantofla-1166356.html#/5-χρωμα-γκρι/23-size-36",
-"name": "Παντόφλα 1166356",
-"usps": [
-"Ανατομικός πάτος",
-"Αντικραδασμική σόλα",
-"Αντιολισθητική σόλα"
-]
-},
 "2506-20311": {
 "hash": "4083fe2826eb",
 "image": "https://www.somaigia-shoes.gr/6640-large_default_2x/pantofla-1166356.jpg",
@@ -60748,6 +60730,22 @@
 "Αντικραδασμική σόλα"
 ]
 },
+"3472-25021": {
+"hash": "6c4943723621",
+"image": "https://www.somaigia-shoes.gr/10031-large_default_2x/sneaker-go-run.jpg",
+"title": "Sneaker Go Run ΧΡΩΜΑ Μπεζ Νούμερο 40",
+"season": "Καλοκαιρινά",
+"category": "Sneakers",
+"gender": "Unisex",
+"segment": "Ανατομικά",
+"ship": true,
+"stock": "in stock",
+"link": "https://www.somaigia-shoes.gr/anatomika/3472-25021-sneaker-go-run.html#/7-χρωμα-μπεζ/27-size-40",
+"name": "Sneaker Go Run",
+"usps": [
+"Αντικραδασμική σόλα"
+]
+},
 "3472-25022": {
 "hash": "6c4943723621",
 "image": "https://www.somaigia-shoes.gr/10031-large_default_2x/sneaker-go-run.jpg",
@@ -61004,22 +61002,6 @@
 "ship": true,
 "stock": "in stock",
 "link": "https://www.somaigia-shoes.gr/home/3475-25088-sneaker-tablada.html#/11-χρωμα-μαύρο/30-size-43",
-"name": "Sneaker Tablada",
-"usps": [
-"Αντικραδασμική σόλα"
-]
-},
-"3475-25089": {
-"hash": "4102d9768f8a",
-"image": "https://www.somaigia-shoes.gr/10219-large_default_2x/sneaker-tablada.jpg",
-"title": "Sneaker Tablada ΧΡΩΜΑ Μαύρο Νούμερο 44",
-"season": "Καλοκαιρινά",
-"category": "Sneakers",
-"gender": "Unisex",
-"segment": "Ανατομικά",
-"ship": true,
-"stock": "in stock",
-"link": "https://www.somaigia-shoes.gr/home/3475-25089-sneaker-tablada.html#/11-χρωμα-μαύρο/31-size-44",
 "name": "Sneaker Tablada",
 "usps": [
 "Αντικραδασμική σόλα"
