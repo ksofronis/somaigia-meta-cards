@@ -48783,24 +48783,6 @@
 "Αντικραδασμική σόλα"
 ]
 },
-"2976-23414": {
-"hash": "ccb51998c9f0",
-"image": "https://www.somaigia-shoes.gr/8954-large_default_2x/casual-510.jpg",
-"title": "Casual 510 ΧΡΩΜΑ Μαύρο Νούμερο 46",
-"season": "Χειμερινά",
-"category": "Casual",
-"gender": "Ανδρικά",
-"segment": "Ανατομικά",
-"ship": true,
-"stock": "in stock",
-"link": "https://www.somaigia-shoes.gr/casual/2976-23414-casual-510.html#/11-χρωμα-μαύρο/33-size-46",
-"name": "Casual 510",
-"usps": [
-"Αποσπώμενος ανατομικός πάτος",
-"Γνήσιο δέρμα",
-"Αντικραδασμική σόλα"
-]
-},
 "3021-23419": {
 "hash": "ecc4699de777",
 "image": "https://www.somaigia-shoes.gr/9032-large_default_2x/sabo-talisman-gelato.jpg",
@@ -61870,5 +61852,75 @@
 "Αποσπώμενος ανατομικός πάτος",
 "Αντικραδασμική σόλα"
 ]
+},
+"3510-25198": {
+"hash": "691c43c9df20",
+"image": "https://www.somaigia-shoes.gr/10353-large_default_2x/pantofla-lolita.jpg",
+"title": "Παντόφλα Lolita ΧΡΩΜΑ Ροζ Νούμερο 37",
+"season": "Χειμερινά",
+"category": "Παντόφλες",
+"gender": "Unisex",
+"segment": "Ανατομικά",
+"ship": false,
+"stock": "in stock",
+"link": "https://www.somaigia-shoes.gr/anatomika/3510-25198-pantofla-lolita.html#/18-χρωμα-ροζ/24-size-37",
+"name": "Παντόφλα Lolita",
+"usps": []
+},
+"3510-25199": {
+"hash": "691c43c9df20",
+"image": "https://www.somaigia-shoes.gr/10353-large_default_2x/pantofla-lolita.jpg",
+"title": "Παντόφλα Lolita ΧΡΩΜΑ Ροζ Νούμερο 38",
+"season": "Χειμερινά",
+"category": "Παντόφλες",
+"gender": "Unisex",
+"segment": "Ανατομικά",
+"ship": false,
+"stock": "in stock",
+"link": "https://www.somaigia-shoes.gr/anatomika/3510-25199-pantofla-lolita.html#/18-χρωμα-ροζ/25-size-38",
+"name": "Παντόφλα Lolita",
+"usps": []
+},
+"3510-25200": {
+"hash": "691c43c9df20",
+"image": "https://www.somaigia-shoes.gr/10353-large_default_2x/pantofla-lolita.jpg",
+"title": "Παντόφλα Lolita ΧΡΩΜΑ Ροζ Νούμερο 39",
+"season": "Χειμερινά",
+"category": "Παντόφλες",
+"gender": "Unisex",
+"segment": "Ανατομικά",
+"ship": false,
+"stock": "in stock",
+"link": "https://www.somaigia-shoes.gr/anatomika/3510-25200-pantofla-lolita.html#/18-χρωμα-ροζ/26-size-39",
+"name": "Παντόφλα Lolita",
+"usps": []
+},
+"3510-25201": {
+"hash": "691c43c9df20",
+"image": "https://www.somaigia-shoes.gr/10353-large_default_2x/pantofla-lolita.jpg",
+"title": "Παντόφλα Lolita ΧΡΩΜΑ Ροζ Νούμερο 40",
+"season": "Χειμερινά",
+"category": "Παντόφλες",
+"gender": "Unisex",
+"segment": "Ανατομικά",
+"ship": false,
+"stock": "in stock",
+"link": "https://www.somaigia-shoes.gr/anatomika/3510-25201-pantofla-lolita.html#/18-χρωμα-ροζ/27-size-40",
+"name": "Παντόφλα Lolita",
+"usps": []
+},
+"3510-25202": {
+"hash": "691c43c9df20",
+"image": "https://www.somaigia-shoes.gr/10353-large_default_2x/pantofla-lolita.jpg",
+"title": "Παντόφλα Lolita ΧΡΩΜΑ Ροζ Νούμερο 41",
+"season": "Χειμερινά",
+"category": "Παντόφλες",
+"gender": "Unisex",
+"segment": "Ανατομικά",
+"ship": false,
+"stock": "in stock",
+"link": "https://www.somaigia-shoes.gr/anatomika/3510-25202-pantofla-lolita.html#/18-χρωμα-ροζ/28-size-41",
+"name": "Παντόφλα Lolita",
+"usps": []
 }
 }
