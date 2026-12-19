@@ -48453,20 +48453,6 @@
 "name": "Γόβα 35792",
 "usps": []
 },
-"2966-23356": {
-"hash": "da10abd3158c",
-"image": "https://www.somaigia-shoes.gr/9807-large_default_2x/gova-35792.jpg",
-"title": "Γόβα 35792 ΧΡΩΜΑ Μπορντό  Νούμερο 41",
-"season": "Χειμερινά",
-"category": "Γόβες",
-"gender": "Γυναικεία",
-"segment": "Ανατομικά",
-"ship": true,
-"stock": "in stock",
-"link": "https://www.somaigia-shoes.gr/goves/2966-23356-gova-35792.html#/28-size-41/42-χρωμα-μπορντό",
-"name": "Γόβα 35792",
-"usps": []
-},
 "2972-24219": {
 "hash": "c3f3ef4fc135",
 "image": "https://www.somaigia-shoes.gr/9838-large_default_2x/sabo-gelato-go.jpg",
@@ -57890,6 +57876,22 @@
 "Αντικραδασμική σόλα"
 ]
 },
+"3434-24735": {
+"hash": "7742b55af01c",
+"image": "https://www.somaigia-shoes.gr/10108-large_default_2x/pantofla-dina.jpg",
+"title": "Παντόφλα DINA ΧΡΩΜΑ Μπεζ - Εκρού Νούμερο 40-41",
+"season": "Χειμερινά",
+"category": "Παντόφλες",
+"gender": "Unisex",
+"segment": "Ανατομικά",
+"ship": false,
+"stock": "in stock",
+"link": "https://www.somaigia-shoes.gr/anatomika/3434-24735-pantofla-dina.html#/59-size-40_41/132-χρωμα-μπεζ_εκρού",
+"name": "Παντόφλα DINA",
+"usps": [
+"Αντικραδασμική σόλα"
+]
+},
 "3435-24739": {
 "hash": "6740e777f2c9",
 "image": "https://www.somaigia-shoes.gr/10105-large_default_2x/pantofla-dina.jpg",
@@ -57917,6 +57919,22 @@
 "ship": false,
 "stock": "in stock",
 "link": "https://www.somaigia-shoes.gr/anatomika/3435-24740-pantofla-dina.html#/17-χρωμα-καφέ/144-size-38_39",
+"name": "Παντόφλα DINA",
+"usps": [
+"Αντικραδασμική σόλα"
+]
+},
+"3435-24741": {
+"hash": "6740e777f2c9",
+"image": "https://www.somaigia-shoes.gr/10105-large_default_2x/pantofla-dina.jpg",
+"title": "Παντόφλα DINA ΧΡΩΜΑ Καφέ Νούμερο 40-41",
+"season": "Χειμερινά",
+"category": "Παντόφλες",
+"gender": "Unisex",
+"segment": "Ανατομικά",
+"ship": false,
+"stock": "in stock",
+"link": "https://www.somaigia-shoes.gr/anatomika/3435-24741-pantofla-dina.html#/17-χρωμα-καφέ/59-size-40_41",
 "name": "Παντόφλα DINA",
 "usps": [
 "Αντικραδασμική σόλα"
