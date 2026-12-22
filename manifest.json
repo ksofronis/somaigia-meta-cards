@@ -34661,6 +34661,24 @@
 "Αντιολισθητική σόλα"
 ]
 },
+"2506-20314": {
+"hash": "4083fe2826eb",
+"image": "https://www.somaigia-shoes.gr/6640-large_default_2x/pantofla-1166356.jpg",
+"title": "Παντόφλα 1166356 ΧΡΩΜΑ Γκρι Νούμερο 40",
+"season": "Χειμερινά",
+"category": "Παντόφλες",
+"gender": "Γυναικεία",
+"segment": "Ανατομικά",
+"ship": false,
+"stock": "in stock",
+"link": "https://www.somaigia-shoes.gr/pantofles/2506-20314-pantofla-1166356.html#/5-χρωμα-γκρι/27-size-40",
+"name": "Παντόφλα 1166356",
+"usps": [
+"Ανατομικός πάτος",
+"Αντικραδασμική σόλα",
+"Αντιολισθητική σόλα"
+]
+},
 "2507-20332": {
 "hash": "3717dc713069",
 "image": "https://www.somaigia-shoes.gr/6744-large_default_2x/sneaker-brescia.jpg",
@@ -48372,6 +48390,20 @@
 "ship": true,
 "stock": "in stock",
 "link": "https://www.somaigia-shoes.gr/botes-botakia/2957-23295-botaki-3000.html#/7-χρωμα-μπεζ/27-size-40",
+"name": "Μποτάκι 3000",
+"usps": []
+},
+"2957-23296": {
+"hash": "65083b75a9c3",
+"image": "https://www.somaigia-shoes.gr/8814-large_default_2x/botaki-3000.jpg",
+"title": "Μποτάκι 3000 ΧΡΩΜΑ Μπεζ Νούμερο 41",
+"season": "Χειμερινά",
+"category": "Μπότες - Μποτάκια",
+"gender": "Γυναικεία",
+"segment": "Ανατομικά",
+"ship": true,
+"stock": "in stock",
+"link": "https://www.somaigia-shoes.gr/botes-botakia/2957-23296-botaki-3000.html#/7-χρωμα-μπεζ/28-size-41",
 "name": "Μποτάκι 3000",
 "usps": []
 },
